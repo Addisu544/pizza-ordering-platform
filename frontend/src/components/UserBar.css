@@ -1,0 +1,13 @@
+/* UserBar.css */
+.custom-cart-button {
+    background-color: transparent;
+    border: none;
+    color: #ff4081; /* Change this to your preferred color */
+    font-size: 18px;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+.custom-cart-button:hover {
+    color: #ff80ab; /* Change hover color if desired */
+}
